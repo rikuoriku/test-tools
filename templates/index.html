@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>住宅設備構成品リスト編集ツール</title>
+
+    <!-- DataTables CSS -->
+    <link rel="stylesheet" href="https://cdn.datatables.net/1.13.7/css/jquery.dataTables.min.css">
+    <link rel="stylesheet" href="https://cdn.datatables.net/select/1.7.0/css/select.dataTables.min.css">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🏠 住宅設備構成品リスト編集ツール</h1>
+            <p>編集したいセルをダブルクリックし、プルダウンから値を選択してください</p>
+        </header>
+
+        <div class="toolbar">
+            <button id="loadBtn" class="btn btn-primary">📂 データを読み込む</button>
+            <button id="downloadBtn" class="btn btn-success" disabled>💾 Excelをダウンロード</button>
+            <div class="status" id="status">準備完了</div>
+        </div>
+
+        <div class="info-panel">
+            <div class="info-item">
+                <span class="label">総行数:</span>
+                <span id="rowCount">-</span>
+            </div>
+            <div class="info-item">
+                <span class="label">LOGICグループ:</span>
+                <span id="logicGroupCount">-</span>
+            </div>
+            <div class="info-item">
+                <span class="label logic-badge">💡 LOGIC行</span>
+                <span>品番が「LOGIC」の行を編集すると、子行も自動更新されます</span>
+            </div>
+        </div>
+
+        <div class="table-container">
+            <table id="dataTable" class="display nowrap" style="width:100%">
+                <thead>
+                    <tr>
+                        <th>区分(ロジック名)</th>
+                        <th>品番</th>
+                        <th>加工コード</th>
+                        <th>変動要因1.0</th>
+                        <th>変動要因2.0</th>
+                        <th>変動要因3.0</th>
+                        <th>変動要因4.0</th>
+                        <th>変動要因5.0</th>
+                        <th>変動要因6.0</th>
+                        <th>変動要因7.0</th>
+                        <th>変動要因8.0</th>
+                        <th>変動要因9.0</th>
+                        <th>変動要因10.0</th>
+                    </tr>
+                </thead>
+                <tbody>
+                </tbody>
+            </table>
+        </div>
+    </div>
+
+    <!-- jQuery -->
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+
+    <!-- DataTables JS -->
+    <script src="https://cdn.datatables.net/1.13.7/js/jquery.dataTables.min.js"></script>
+    <script src="https://cdn.datatables.net/select/1.7.0/js/dataTables.select.min.js"></script>
+
+    <!-- Custom JS -->
+    <script src="{{ url_for('static', filename='js/app.js') }}"></script>
+</body>
+</html>

@@ -1,0 +1,33 @@
+# 仮想環境
+venv/
+.venv/
+env/
+ENV/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# 一時ファイル
+temp_*.xlsm
+temp_*.xlsx
+*.tmp
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+.DS_Store
+.venv
+__pycache__
+.DS_Store
+.venv
+__pycache__
